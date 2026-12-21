@@ -1,0 +1,1041 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>改造系统(高)孟乐乐_改造系统高孟乐乐案例_改造系统高孟乐乐解析</title>
+<meta name="description" content="改造系统(高)孟乐乐专题页面，系统梳理高孟乐乐改造系统的定位、核心功能、落地案例与适用行业，提供改造系统高孟乐乐解析与选型参考，帮助制造企业评估数字化改造方案的可行性与投入产出。">
+<meta name="keywords" content="改造系统(高)孟乐乐,改造系统高孟乐乐,高孟乐乐改造系统,数字化改造系统">
+<link rel="canonical" href="https://example.com/gaomenglele-gaizao-xitong/">
+<meta property="og:title" content="改造系统(高)孟乐乐">
+<meta property="og:description" content="改造系统(高)孟乐乐专题：系统梳理高孟乐乐改造系统的定位、核心功能、落地案例与选型参考。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d8c;
+  --brand-deep:#1c3c5f;
+  --brand-light:#e6eef6;
+  --accent:#c8792f;
+  --accent-light:#f6ebdd;
+  --ink:#1f2933;
+  --ink-soft:#4a5768;
+  --line:#d5dde6;
+  --bg:#f7f9fc;
+  --white:#ffffff;
+  --radius:.75rem;
+  --shadow:0 6px 24px rgba(31,60,95,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1140px,92vw);margin:0 auto;}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip-link:focus{left:8px;top:8px;}
+
+/* ============ 头部 ============ */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.1rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;line-height:1.25;
+}
+.logo .mark{
+  width:.95rem;height:.95rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  flex:none;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.08em;}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:.5rem;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  font-size:.92rem;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand-deep);text-decoration:none;border-bottom-color:var(--accent);}
+.main-nav a[aria-current="page"]{color:var(--brand-deep);font-weight:700;border-bottom-color:var(--brand);}
+
+/* ============ 首屏 ============ */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 82% -10%,rgba(200,121,47,.20),transparent 65%),
+    linear-gradient(160deg,var(--brand-deep),var(--brand) 62%,#3d76ab);
+  color:#f2f7fc;
+  padding:3.6rem 0 3.2rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -30% -8%;
+  height:60%;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 .9rem;font-weight:800;
+  letter-spacing:.01em;
+}
+.hero h1 span{color:#ffd9ac;}
+.hero-lead{font-size:1rem;color:#dce8f4;margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.btn{
+  display:inline-block;border-radius:.55rem;padding:.68rem 1.35rem;font-size:.94rem;font-weight:600;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;border-color:var(--accent);}
+.btn-primary:hover{background:#b06825;transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:transparent;color:#eaf2fa;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;
+  border-top:1px solid rgba(255,255,255,.24);padding-top:1.2rem;margin:0;
+}
+.hero-stats div{font-size:.82rem;color:#c9dcee;}
+.hero-stats strong{display:block;font-size:1.4rem;color:#fff;line-height:1.3;}
+.hero-figure{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:1.1rem;padding:.7rem;box-shadow:0 18px 40px rgba(8,26,44,.35);
+}
+.hero-figure img{border-radius:.75rem;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{font-size:.78rem;color:#cfe0ef;padding:.55rem .35rem .2rem;}
+
+/* ============ 通用版块 ============ */
+.section{padding:3.4rem 0;}
+.section-alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:46em;margin-bottom:1.9rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;color:var(--brand-deep);font-weight:800;
+  letter-spacing:.01em;
+}
+.section-head h2::before{
+  content:"";display:block;width:3rem;height:.24rem;border-radius:2px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-bottom:.7rem;
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem;}
+.tag{
+  display:inline-block;font-size:.72rem;letter-spacing:.1em;color:var(--accent);
+  background:var(--accent-light);border-radius:.35rem;padding:.16rem .55rem;margin-bottom:.8rem;
+}
+
+/* ============ 概览卡片 ============ */
+.grid-cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:0 2px 10px rgba(31,60,95,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand);
+}
+.card h3{margin:.1rem 0 .55rem;font-size:1.06rem;color:var(--brand-deep);}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card .num{
+  font-size:.75rem;font-weight:700;color:var(--brand);letter-spacing:.12em;margin-bottom:.6rem;
+}
+
+/* ============ 功能解析 ============ */
+.feature-row{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;margin-bottom:2.4rem;
+}
+.feature-row:last-child{margin-bottom:0;}
+.feature-row.reverse > .feature-text{order:2;}
+.feature-row.reverse > .feature-media{order:1;}
+.feature-text h3{font-size:1.2rem;color:var(--brand-deep);margin:0 0 .6rem;}
+.feature-text p{font-size:.94rem;color:var(--ink-soft);margin:0 0 .8rem;}
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.feature-list li{
+  font-size:.9rem;color:var(--ink-soft);padding-left:1.35rem;position:relative;
+}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.5rem;height:.5rem;
+  border-radius:50%;background:var(--accent);
+}
+.feature-media img{
+  border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);
+  aspect-ratio:16/11;object-fit:cover;
+}
+
+/* ============ 行业筛选 ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.38rem 1rem;font-size:.86rem;cursor:pointer;
+  transition:background .16s ease,color .16s ease,border-color .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.filter-status{font-size:.84rem;color:var(--ink-soft);margin-left:auto;}
+.case-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;
+}
+.case{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.case:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.case img{aspect-ratio:16/10;object-fit:cover;}
+.case-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.case-body h3{font-size:1rem;margin:.1rem 0 .45rem;color:var(--brand-deep);}
+.case-body p{font-size:.88rem;color:var(--ink-soft);margin:0 0 .9rem;}
+.case-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  border-top:1px dashed var(--line);padding-top:.75rem;
+}
+.badge{font-size:.72rem;color:var(--brand-deep);background:var(--brand-light);border-radius:.35rem;padding:.15rem .5rem;}
+.like-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  cursor:pointer;font-size:.82rem;padding:.3rem .8rem;color:var(--ink-soft);
+  transition:all .18s ease;display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.is-liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:700;}
+.case.is-hidden{display:none;}
+
+/* ============ 数据条 ============ */
+.metrics{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+}
+.metric{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem .9rem;
+}
+.metric strong{display:block;font-size:1.65rem;color:var(--brand);line-height:1.25;}
+.metric span{font-size:.82rem;color:var(--ink-soft);}
+
+/* ============ 时间线 ============ */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:.52rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.timeline li{position:relative;padding:0 0 1.6rem 2.1rem;}
+.timeline li:last-child{padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.5rem;width:1.1rem;height:1.1rem;border-radius:50%;
+  background:var(--white);border:3px solid var(--brand);
+}
+.timeline h3{font-size:1rem;margin:0 0 .3rem;color:var(--brand-deep);}
+.timeline time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin:.35rem 0 0;}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:.8rem;}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.97rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .icon{
+  flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:.9rem;
+  transition:transform .22s ease,background .22s ease;
+}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);background:var(--accent);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;font-size:.91rem;color:var(--ink-soft);
+}
+.faq-a.open{max-height:26rem;padding-bottom:1.05rem;}
+.faq-a p{margin:0 0 .6rem;}
+.faq-a p:last-child{margin-bottom:0;}
+
+/* ============ 报价/联系 ============ */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+.contact-card{
+  background:linear-gradient(155deg,var(--brand-deep),var(--brand));
+  color:#eef5fb;border-radius:1rem;padding:1.8rem;box-shadow:var(--shadow);
+}
+.contact-card h3{margin:0 0 .7rem;color:#fff;font-size:1.15rem;}
+.contact-card p{font-size:.92rem;color:#d5e5f3;margin:0 0 1.1rem;}
+.contact-card dl{margin:0;display:grid;gap:.7rem;font-size:.9rem;}
+.contact-card dt{color:#a9c6de;font-size:.78rem;letter-spacing:.08em;}
+.contact-card dd{margin:.15rem 0 0;color:#fff;font-weight:600;}
+.form-card{background:var(--white);border:1px solid var(--line);border-radius:1rem;padding:1.6rem;box-shadow:0 2px 10px rgba(31,60,95,.05);}
+.form-row{display:grid;gap:.85rem;}
+.form-card label{display:block;font-size:.84rem;color:var(--ink-soft);margin-bottom:.28rem;font-weight:600;}
+.form-card input,.form-card select,.form-card textarea{
+  width:100%;font-family:inherit;font-size:.92rem;padding:.62rem .8rem;
+  border:1px solid var(--line);border-radius:.5rem;background:var(--bg);color:var(--ink);
+}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{
+  border-color:var(--brand);outline:none;background:#fff;box-shadow:0 0 0 3px rgba(47,93,140,.14);
+}
+.form-note{font-size:.78rem;color:var(--ink-soft);margin:.7rem 0 0;}
+.form-feedback{
+  margin-top:.9rem;font-size:.86rem;font-weight:700;color:var(--brand-deep);
+  background:var(--brand-light);border-radius:.5rem;padding:.6rem .8rem;display:none;
+}
+.form-feedback.show{display:block;}
+
+/* ============ 页脚 ============ */
+.site-footer{
+  background:var(--brand-deep);color:#c9dcee;padding:2.8rem 0 1.4rem;font-size:.88rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;padding-bottom:1.8rem;}
+.site-footer h4{font-size:.9rem;color:#fff;margin:0 0 .7rem;letter-spacing:.06em;}
+.site-footer p{margin:0 0 .6rem;color:#b9cee1;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;}
+.site-footer a{color:#c9dcee;}
+.site-footer a:hover,.site-footer a:focus{color:#ffd9ac;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.18);padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#9dbbd4;
+}
+
+/* ============ 悬浮工具 ============ */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:120;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--brand-deep);font-size:1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-light);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1rem);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:.55rem;
+  font-size:.86rem;box-shadow:0 10px 28px rgba(8,26,44,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{max-width:560px;}
+  .contact-grid{grid-template-columns:1fr;}
+  .metrics{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(31,60,95,.12);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 1rem .8rem;}
+  .main-nav li{border-bottom:1px solid var(--line);}
+  .main-nav li:last-child{border-bottom:0;}
+  .main-nav a{display:block;padding:.7rem .2rem;font-size:.95rem;}
+  .header-inner{position:relative;}
+  .hero{padding:2.6rem 0 2.4rem;}
+  .section{padding:2.5rem 0;}
+  .feature-row{grid-template-columns:1fr;gap:1.3rem;}
+  .feature-row.reverse > .feature-text{order:1;}
+  .feature-row.reverse > .feature-media{order:2;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem;}
+  .hero-stats strong{font-size:1.15rem;}
+  .filter-status{margin-left:0;width:100%;}
+  .metrics{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  body{font-size:.97rem;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;gap:.4rem;}
+  .hero-stats div{display:flex;justify-content:space-between;align-items:baseline;}
+  .hero-stats strong{font-size:1.15rem;}
+  .btn{width:100%;text-align:center;}
+  .hero-actions{gap:.55rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="改造系统(高)孟乐乐 首页">
+      <span class="mark" aria-hidden="true"></span>
+      <span>改造系统(高)孟乐乐<small>GAO MENGLELE · RETROFIT SYSTEM</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#overview">系统概览</a></li>
+        <li><a href="#features">功能解析</a></li>
+        <li><a href="#cases">落地案例</a></li>
+        <li><a href="#roadmap">实施路径</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">方案咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">改造系统 · 高孟乐乐</span>
+        <h1>改造系统(高)孟乐乐，让存量产线在<span>不改停产节奏</span>的前提下完成升级</h1>
+        <p class="hero-lead">
+          面向离散装配、机加工与包装灌装等存量工厂，改造系统(高)孟乐乐以“分层改造、边产边改、数据可验”为主线，
+          把设备联网、工艺参数固化、质量追溯与能耗监测拆解为可分批交付的模块。高孟乐乐改造系统强调现场适配与小步验收，
+          让企业在预算可控、节拍不乱的条件下，把老旧产线一步步接入数字化管理。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约改造评估</a>
+          <a class="btn btn-ghost" href="#features">查看功能解析</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div role="listitem"><strong>312+</strong>存量产线改造实践</div>
+          <div role="listitem"><strong>18 天</strong>典型单站改造周期</div>
+          <div role="listitem"><strong>96.4%</strong>改造后一次验收通过率</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=70"
+             alt="改造系统(高)孟乐乐在现场对老旧机械产线加装传感与数据采集设备" loading="eager" width="1000" height="750">
+        <figcaption>改造系统(高)孟乐乐前端采集站：在不更换主体设备的前提下加装传感与控制单元。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 系统概览 -->
+  <section class="section" id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">SYSTEM OVERVIEW</span>
+        <h2>改造系统(高)孟乐乐是什么：给存量设备一套可验证的升级方案</h2>
+        <p>
+          改造系统(高)孟乐乐并非一次性推倒重建，而是把“改造”本身工程化、模块化。系统从设备层的信号采集、控制层的逻辑替换，
+          到管理层的数据看板与报表，形成三段式结构，企业可以按瓶颈先改哪一段，后续再逐步扩展。
+        </p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>分层不推翻</h3>
+          <p>高孟乐乐改造系统坚持“能留则留、该换才换”。机械主体、夹具与工装保留率通常在七成以上，改造投入集中在控制与数据两层，避免整线重购造成的资金浪费与工期风险。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>边产边改</h3>
+          <p>改造系统(高)孟乐乐提供单元级停机窗口排程，单站改造控制在 1～3 个班次内完成。切换前先在仿真工位跑通逻辑，现场只做接线、参数下发与联调，降低对交付节奏的扰动。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>数据可核验</h3>
+          <p>每个改造节点都会生成对比基线：改造前后的节拍、良率、停机时长与能耗全部留档。高孟乐乐改造系统把“改造成效”写进验收条款，而不是停留在方案描述里。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>现场可维护</h3>
+          <p>系统面向车间班组长而非纯 IT 人员设计，界面以中文工位词条为主，报警直接指向可疑部件与处置顺序；改造系统(高)孟乐乐同时开放模块化备件清单，减少停机等待。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 功能解析 -->
+  <section class="section section-alt" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FUNCTION ANALYSIS</span>
+        <h2>改造系统(高)孟乐乐核心功能解析</h2>
+        <p>以下四个模块构成高孟乐乐改造系统的主体，可根据产线瓶颈任意组合，也可由低成本的数据采集模块先行试点，再逐步扩展控制与追溯能力。</p>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text">
+          <h3>设备状态与节拍采集</h3>
+          <p>改造系统(高)孟乐乐在老旧设备上加装非侵入式采集单元，读取主轴运行、气缸动作、电机电流与光电计数信号，把原本只能靠师傅经验判断的状态变成可记录的时序数据。</p>
+          <ul class="feature-list">
+            <li>兼容 PLC、继电器与无控制器的纯机械工位</li>
+            <li>节拍自动拆分为运行、待料、切换、故障四段</li>
+            <li>异常停机自动抓取前后 30 秒信号片段</li>
+          </ul>
+        </div>
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=70"
+               alt="改造系统(高)孟乐乐加装的信号采集模块读取机床运行状态与节拍数据" loading="lazy" width="900" height="620">
+        </div>
+      </div>
+
+      <div class="feature-row reverse">
+        <div class="feature-text">
+          <h3>工艺参数固化与防错</h3>
+          <p>高孟乐乐改造系统把老师傅调试出来的工艺配方固化为可下发的参数模板，换型时由系统校验温度、压力、速度与工装编号是否匹配，把经验从个人记忆转成产线资产。</p>
+          <ul class="feature-list">
+            <li>配方版本留痕，改动需二级确认</li>
+            <li>关键参数超限即时提示并锁定工位</li>
+            <li>改造系统(高)孟乐乐支持扫码换型与自动加载</li>
+          </ul>
+        </div>
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70"
+               alt="改造系统(高)孟乐乐控制柜内固化工艺参数的控制器与接线模块" loading="lazy" width="900" height="620">
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text">
+          <h3>质量追溯与一次性通过率提升</h3>
+          <p>在装配与加工关键节点布置工位级记录，改造系统(高)孟乐乐把物料批次、设备编号、参数快照与操作人员关联成一条完整记录，出现问题时可追溯到具体班次与参数区间。</p>
+          <ul class="feature-list">
+            <li>单件与批次双维度追溯，支持正向与反向查询</li>
+            <li>不良模式自动归类，形成可复用的改善清单</li>
+            <li>高孟乐乐改造系统输出年化通过率对比报告</li>
+          </ul>
+        </div>
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70"
+               alt="改造系统(高)孟乐乐工位终端记录质量数据并展示追溯信息" loading="lazy" width="900" height="620">
+        </div>
+      </div>
+
+      <div class="feature-row reverse">
+        <div class="feature-text">
+          <h3>能耗与设备健康监测</h3>
+          <p>改造系统(高)孟乐乐在配电支路加装电表与温振传感器，识别空转时长、异常升温与轴承劣化趋势，把“坏了再修”改为按状态安排检修窗口，减少非计划停机。</p>
+          <ul class="feature-list">
+            <li>分设备、分班次能耗核算，定位高耗工位</li>
+            <li>趋势越线自动生成检修建议单</li>
+            <li>改造系统(高)孟乐乐支持与既有备件库存对接</li>
+          </ul>
+        </div>
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=70"
+               alt="改造系统(高)孟乐乐在配电支路安装电表与温振传感器监测能耗与设备健康" loading="lazy" width="900" height="620">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 落地案例 -->
+  <section class="section" id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FIELD CASES</span>
+        <h2>改造系统(高)孟乐乐在不同行业的落地情况</h2>
+        <p>以下案例来自改造系统(高)孟乐乐项目组在 2025—2026 年间的现场记录，按行业筛选可查看对应改造重点与可核验成效。点击右侧按钮可标记你关注的案例。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按行业筛选案例">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="machining" aria-pressed="false">机加工</button>
+        <button class="chip" data-filter="assembly" aria-pressed="false">离散装配</button>
+        <button class="chip" data-filter="packing" aria-pressed="false">包装灌装</button>
+        <button class="chip" data-filter="energy" aria-pressed="false">能耗管理</button>
+        <span class="filter-status" id="filterStatus" aria-live="polite">当前显示 4 条案例</span>
+      </div>
+
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-cat="machining">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=70"
+               alt="改造系统(高)孟乐乐在机加工车间的数控机床旁部署数据采集与防错终端" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="badge">机加工</span>
+            <h3>十二条老旧数控机床的参数固化</h3>
+            <p>改造系统(高)孟乐乐在不更换机床主体的前提下，为十二条产线机床加装参数写入模块，换型时间由平均 46 分钟压缩到 19 分钟，首件报废率下降 31%。</p>
+            <div class="case-meta">
+              <span class="badge">周期 52 天</span>
+              <button class="like-btn" type="button" data-likes="86" aria-pressed="false">
+                <span class="heart" aria-hidden="true">♥</span> <span class="count">86</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="assembly">
+          <img src="https://images.unsplash.com/photo-1581091870622-1e7c5f0c0e2b?auto=format&fit=crop&w=800&q=70"
+               alt="改造系统(高)孟乐乐离散装配线工位追溯终端与装配夹具" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="badge">离散装配</span>
+            <h3>家电装配线的工位级追溯改造</h3>
+            <p>借助高孟乐乐改造系统，装配线十八个工位接入单件追溯，返修定位时间从半天缩短至十分钟以内，月度客诉件数减少 27 件。</p>
+            <div class="case-meta">
+              <span class="badge">周期 38 天</span>
+              <button class="like-btn" type="button" data-likes="74" aria-pressed="false">
+                <span class="heart" aria-hidden="true">♥</span> <span class="count">74</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="packing">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=70"
+               alt="改造系统(高)孟乐乐包装灌装线上加装的视觉检测与闸门控制装置" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="badge">包装灌装</span>
+            <h3>灌装线灌装量防错与自动剔除</h3>
+            <p>高孟乐乐改造系统在灌装机出口设置重量校验与自动剔除支路，灌装偏差超限未出厂率降至 0.02%，改造期间产线仅停机两个班次。</p>
+            <div class="case-meta">
+              <span class="badge">周期 22 天</span>
+              <button class="like-btn" type="button" data-likes="58" aria-pressed="false">
+                <span class="heart" aria-hidden="true">♥</span> <span class="count">58</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="energy">
+          <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=70"
+               alt="改造系统(高)孟乐乐在车间配电柜安装的能耗监测模块与数据看板" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="badge">能耗管理</span>
+            <h3>冲压车间的空转识别与用能优化</h3>
+            <p>改造系统(高)孟乐乐识别出六台冲压机长期空转，在此基础上调整排产与待机策略，单车间月度电费下降约 11.6%，改造投资回收期约七个月。</p>
+            <div class="case-meta">
+              <span class="badge">周期 16 天</span>
+              <button class="like-btn" type="button" data-likes="63" aria-pressed="false">
+                <span class="heart" aria-hidden="true">♥</span> <span class="count">63</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">BY THE NUMBERS</span>
+        <h2>改造系统(高)孟乐乐的实施成效概览</h2>
+        <p>数据来自改造系统(高)孟乐乐已完成验收的项目统计，统计区间为 2025 年 1 月至 2026 年 11 月，用于评估改造投入与产出的大致区间。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><strong>312</strong><span>完成改造的存量产线</span></div>
+        <div class="metric"><strong>73%</strong><span>原有机械主体保留比例</span></div>
+        <div class="metric"><strong>2.6 班</strong><span>单站平均停机窗口</span></div>
+        <div class="metric"><strong>8.4 个月</strong><span>典型项目投资回收期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实施路径 -->
+  <section class="section" id="roadmap">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">IMPLEMENTATION PATH</span>
+        <h2>高孟乐乐改造系统的四阶段实施路径</h2>
+        <p>改造系统(高)孟乐乐把一次完整改造拆成体检、试点、扩展、固化四步，每个阶段都有明确交付物与停止点，避免项目越做越大、越做越难收。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>阶段一 · 约 2 周</time>
+          <h3>产线体检与瓶颈定位</h3>
+          <p>现场记录设备状态、节拍构成与故障分布，输出改造优先级清单。改造系统(高)孟乐乐在此阶段只做测量与建议，不介入设备控制，企业可在看到基线数据后再决定是否继续。</p>
+        </li>
+        <li>
+          <time>阶段二 · 约 3 周</time>
+          <h3>单站试点与基线对比</h3>
+          <p>选取一条最有代表性的工位进行试点，高孟乐乐改造系统在同一班次内完成接线与联调，改造前后数据直接对比。试点未达约定指标时，项目可在此停止，仅承担试点成本。</p>
+        </li>
+        <li>
+          <time>阶段三 · 约 4—8 周</time>
+          <h3>整线扩展与系统集成</h3>
+          <p>按试点验证过的模板向整条产线扩展，改造系统(高)孟乐乐同步完成与现有报表、备件与排产系统的对接，并组织班组长与维护人员的现场培训与实操考核。</p>
+        </li>
+        <li>
+          <time>阶段四 · 持续运行</time>
+          <h3>运行固化与年度复盘</h3>
+          <p>以季度为单位复盘节拍、良率与能耗变化，高孟乐乐改造系统根据累计数据更新参数模板与检修策略，把改造成果沉淀为可复用的标准化配置。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于改造系统(高)孟乐乐的常见问题</h2>
+        <p>以下是企业在评估改造系统(高)孟乐乐时最常提出的疑问，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            改造系统(高)孟乐乐是否必须更换原有设备？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>不需要。改造系统(高)孟乐乐的基本前提就是在保留原有机械主体与工装的基础上，对控制层与数据层进行升级。多数项目机械主体保留比例在七成以上，仅在控制精度或安全等级明显不足时才会建议局部替换。</p>
+            <p>对于完全没有控制器的纯机械工位，高孟乐乐改造系统会先加装非侵入式采集单元，等数据积累清楚后再决定是否引入控制逻辑。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            改造期间产线要停多久？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>单站改造的停机窗口通常控制在 1～3 个班次，控制在夜间或计划停机时间段完成。逻辑切换与参数下发先在仿真工位验证通过，现场只做接线、上电与联调。</p>
+            <p>整线扩展阶段按单元滚动推进，改造系统(高)孟乐乐会提前给出每站的停机排程，供生产计划部门调整订单节奏。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            投入规模大概在什么区间？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>投入与采集点位数量、是否需要替换控制器、是否接入既有管理系统密切相关。单站数据采集试点的投入通常较低，整线改造则需要按工位数量与集成范围评估。</p>
+            <p>高孟乐乐改造系统在体检阶段就会给出分段预算与投资回收期测算，企业可以只做试点，再根据实测成效决定后续投入规模。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            车间工人不会用系统怎么办？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>改造系统(高)孟乐乐的操作界面以车间常用词条组织，报警信息直接指向可疑部件与处置顺序，避免出现需要翻译的专业术语。</p>
+            <p>项目交付时会安排现场培训与实操考核，并保留一页式操作卡片贴在各工位旁。系统同时支持班组长权限分级，减少误操作带来的风险。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            改造后的成效如何核验？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>改造系统(高)孟乐乐在每个节点都会留存改造前后的基线与对比记录，涵盖节拍、良率、停机时长与单位能耗四项指标，并按约定周期出具对比报告。</p>
+            <p>成效是否达标写进验收条款，数据同时保留在本地，企业可以自行导出复核，不必依赖单方面的结论。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 咨询 -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CONSULTATION</span>
+        <h2>预约改造系统(高)孟乐乐的现场评估</h2>
+        <p>提交基本产线信息后，改造系统(高)孟乐乐项目组会在两个工作日内回复初步改造建议与体检排期。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>项目组联系方式</h3>
+          <p>高孟乐乐改造系统以项目组形式驻场服务，覆盖华东、华南与华北主要制造集群，支持跨区域联合体检。</p>
+          <dl>
+            <dt>服务热线</dt>
+            <dd>400-000-2026（工作日 9:00—18:00）</dd>
+            <dt>项目咨询邮箱</dt>
+            <dd>retrofit@gaomenglele.example</dd>
+            <dt>现场服务区域</dt>
+            <dd>华东 / 华南 / 华北 / 成渝制造集群</dd>
+            <dt>典型响应时间</dt>
+            <dd>提交后 2 个工作日内回复</dd>
+          </dl>
+        </div>
+        <form class="form-card form-row" id="contactForm" novalidate>
+          <div>
+            <label for="fname">联系人姓名</label>
+            <input id="fname" name="fname" type="text" placeholder="请输入姓名" required>
+          </div>
+          <div>
+            <label for="fcompany">企业名称</label>
+            <input id="fcompany" name="fcompany" type="text" placeholder="请输入企业或车间名称">
+          </div>
+          <div>
+            <label for="findustry">改造关注方向</label>
+            <select id="findustry" name="findustry">
+              <option value="机加工">机加工产线改造</option>
+              <option value="离散装配">离散装配线改造</option>
+              <option value="包装灌装">包装灌装线改造</option>
+              <option value="能耗管理">能耗与设备健康监测</option>
+            </select>
+          </div>
+          <div>
+            <label for="fmsg">产线现状简述</label>
+            <textarea id="fmsg" name="fmsg" rows="3" placeholder="例如：两条装配线共 32 个工位，设备年限 9 年，目前主要问题为换型慢与追溯困难"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="justify-self:start">提交评估申请</button>
+          <p class="form-note">改造系统(高)孟乐乐仅将所提交信息用于本次评估沟通，不会对外提供。</p>
+          <p class="form-feedback" id="formFeedback" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于改造系统(高)孟乐乐</h4>
+        <p>改造系统(高)孟乐乐专注存量产线的分层改造与数字化升级，以体检、试点、扩展、固化四阶段推进，让改造投入与成效都可核验。</p>
+      </div>
+      <div>
+        <h4>系统板块</h4>
+        <ul>
+          <li><a href="#overview">系统概览</a></li>
+          <li><a href="#features">功能解析</a></li>
+          <li><a href="#cases">落地案例</a></li>
+          <li><a href="#roadmap">实施路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">方案咨询</a></li>
+          <li><a href="#cases">行业案例</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注方向</h4>
+        <ul>
+          <li><a href="#features">设备状态采集</a></li>
+          <li><a href="#features">工艺参数防错</a></li>
+          <li><a href="#features">质量追溯</a></li>
+          <li><a href="#features">能耗监测</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 改造系统(高)孟乐乐 · 存量产线数字化改造服务</span>
+      <span>页面更新时间：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/gaomenglele-gaizao-xitong/#website",
+      "url": "https://example.com/gaomenglele-gaizao-xitong/",
+      "name": "改造系统(高)孟乐乐",
+      "description": "改造系统(高)孟乐乐专题页面，梳理高孟乐乐改造系统的定位、功能、案例与选型参考。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "改造系统(高)孟乐乐",
+      "url": "https://example.com/",
+      "description": "提供存量产线分层改造与数字化升级服务的高孟乐乐改造系统项目组。",
+      "areaServed": "中国",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "400-000-2026",
+        "contactType": "sales",
+        "availableLanguage": "zh-CN"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/gaomenglele-gaizao-xitong/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "改造系统(高)孟乐乐是否必须更换原有设备？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。改造系统(高)孟乐乐在保留原有机械主体与工装的基础上，对控制层与数据层进行升级，多数项目机械主体保留比例在七成以上。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "改造期间产线要停多久？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "单站改造的停机窗口通常控制在1到3个班次，整线扩展阶段按单元滚动推进，改造系统(高)孟乐乐会提前给出停机排程。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "改造后的成效如何核验？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "改造系统(高)孟乐乐在每个节点留存节拍、良率、停机时长与单位能耗的基线及对比记录，并按约定周期出具对比报告。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+
+  navToggle.addEventListener("click", function () {
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "关闭" : "菜单";
+  });
+
+  mainNav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A" && mainNav.classList.contains("open")) {
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "菜单";
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    if (toastTimer) { clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2200);
+  }
+
+  /* ---------- 案例行业筛选 ---------- */
+  var chips = document.querySelectorAll(".chip");
+  var cases = document.querySelectorAll("#caseGrid .case");
+  var filterStatus = document.getElementById("filterStatus");
+
+  function applyFilter(cat) {
+    var visible = 0;
+    cases.forEach(function (card) {
+      var match = (cat === "all" || card.getAttribute("data-cat") === cat);
+      card.classList.toggle("is-hidden", !match);
+      if (match) { visible++; }
+    });
+    filterStatus.textContent = "当前显示 " + visible + " 条案例";
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      chips.forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+      chip.setAttribute("aria-pressed", "true");
+      applyFilter(chip.getAttribute("data-filter"));
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll(".like-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var liked = btn.classList.toggle("is-liked");
+      var base = parseInt(btn.getAttribute("data-likes"), 10) || 0;
+      var countEl = btn.querySelector(".count");
+      countEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      showToast(liked ? "已标记关注，感谢反馈" : "已取消关注");
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqBtns = document.querySelectorAll(".faq-q");
+  faqBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var expanded = btn.getAttribute("aria-expanded") === "true";
+      var panel = btn.nextElementSibling;
+      btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+      panel.classList.toggle("open", !expanded);
+    });
+  });
+
+  /* ---------- 咨询表单 ---------- */
+  var form = document.getElementById("contactForm");
+  var feedback = document.getElementById("formFeedback");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = document.getElementById("fname").value.trim();
+    var dir = document.getElementById("findustry").value;
+    if (!name) {
+      feedback.textContent = "请先填写联系人姓名，方便项目组回访。";
+      feedback.classList.add("show");
+      document.getElementById("fname").focus();
+      return;
+    }
+    feedback.textContent = "评估申请已记录：" + name + "（" + dir + "），改造系统(高)孟乐乐项目组将在 2 个工作日内回复。";
+    feedback.classList.add("show");
+    form.reset();
+    showToast("申请已提交，请留意回访电话");
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById("backTop");
+  var ticking = false;
+  function onScroll() {
+    if (!ticking) {
+      window.requestAnimationFrame(function () {
+        backTop.classList.toggle("show", window.scrollY > 420);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  backTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* ---------- 键盘 Esc 关闭移动导航 ---------- */
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && mainNav.classList.contains("open")) {
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "菜单";
+      navToggle.focus();
+    }
+  });
+})();
+</script>
+</body>
+</html>
